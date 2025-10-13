@@ -2,6 +2,7 @@ services:
   - type: web
     name: dinedash-backend
     runtime: python
+    rootDir: dinedash-backend
     buildCommand: "./build.sh"
     startCommand: "./start.sh"
     envVars:
