@@ -25,6 +25,8 @@ services:
         value: your-flutterwave-public-key
       - key: FLUTTERWAVE_SECRET_KEY
         value: your-flutterwave-secret-key
+      - key: DJANGO_SETTINGS_MODULE
+        value: dinedash.settings
 
 databases:
   - name: dinedash-db
